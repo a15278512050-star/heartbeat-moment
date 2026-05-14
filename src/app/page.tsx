@@ -128,7 +128,7 @@ export default function HomePage() {
         <Card className="w-full max-w-md">
           <CardHeader className="space-y-1 text-center">
             <div className="mx-auto mb-2 text-4xl">💕</div>
-            <CardTitle className="text-2xl font-bold text-gray-900">
+            <CardTitle className="text-2xl font-bold text-purple-600">
               心动时刻
             </CardTitle>
             <CardDescription>
@@ -177,7 +177,7 @@ export default function HomePage() {
       <header className="bg-white/80 backdrop-blur-sm border-b sticky top-0 z-50">
         <div className="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
           <div>
-            <h1 className="text-xl font-bold text-gray-900">心动时刻</h1>
+            <h1 className="text-xl font-bold text-purple-600">心动时刻</h1>
             <p className="text-sm text-gray-500">你的专属虚拟男友</p>
           </div>
           <div className="flex items-center gap-4">
